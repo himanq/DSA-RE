@@ -116,6 +116,7 @@ A growing collection of solved coding problems, organized by topic to support re
 | [0003-longest-substring-without-repeating-characters](https://github.com/himanq/DSA-RE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/himanq/DSA-REVISION/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/himanq/DSA-REVISION/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/himanq/DSA-REVISION/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/himanq/DSA-REVISION/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/himanq/DSA-REVISION/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/himanq/DSA-REVISION/tree/master/0930-binary-subarrays-with-sum) |
@@ -130,6 +131,7 @@ A growing collection of solved coding problems, organized by topic to support re
 | [0058-length-of-last-word](https://github.com/himanq/DSA-REVISION/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/himanq/DSA-REVISION/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/himanq/DSA-REVISION/tree/master/0076-minimum-window-substring) |
+| [0387-first-unique-character-in-a-string](https://github.com/himanq/DSA-REVISION/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/himanq/DSA-REVISION/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/himanq/DSA-REVISION/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2109-adding-spaces-to-a-string](https://github.com/himanq/DSA-REVISION/tree/master/2109-adding-spaces-to-a-string) |
@@ -162,6 +164,7 @@ A growing collection of solved coding problems, organized by topic to support re
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/himanq/DSA-REVISION/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/himanq/DSA-REVISION/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/himanq/DSA-REVISION/tree/master/0992-subarrays-with-k-different-integers) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -197,4 +200,8 @@ A growing collection of solved coding problems, organized by topic to support re
 | ------- |
 | [0067-add-binary](https://github.com/himanq/DSA-REVISION/tree/master/0067-add-binary) |
 | [2109-adding-spaces-to-a-string](https://github.com/himanq/DSA-REVISION/tree/master/2109-adding-spaces-to-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/himanq/DSA-REVISION/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
