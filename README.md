@@ -49,6 +49,7 @@ A growing collection of solved coding problems, organized by topic to support re
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/himanq/DSA-RE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/himanq/DSA-RE/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/himanq/DSA-RE/tree/master/1552-magnetic-force-between-two-balls) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/himanq/DSA-REVISION/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/himanq/DSA-REVISION/tree/master/2109-adding-spaces-to-a-string) |
 | [2643-row-with-maximum-ones](https://github.com/himanq/DSA-REVISION/tree/master/2643-row-with-maximum-ones) |
 ## Binary Search
@@ -135,6 +136,7 @@ A growing collection of solved coding problems, organized by topic to support re
 | [0424-longest-repeating-character-replacement](https://github.com/himanq/DSA-REVISION/tree/master/0424-longest-repeating-character-replacement) |
 | [0917-reverse-only-letters](https://github.com/himanq/DSA-REVISION/tree/master/0917-reverse-only-letters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/himanq/DSA-REVISION/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/himanq/DSA-REVISION/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/himanq/DSA-REVISION/tree/master/2109-adding-spaces-to-a-string) |
 ## Sorting
 |  |
@@ -176,6 +178,7 @@ A growing collection of solved coding problems, organized by topic to support re
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/himanq/DSA-REVISION/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0917-reverse-only-letters](https://github.com/himanq/DSA-REVISION/tree/master/0917-reverse-only-letters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/himanq/DSA-REVISION/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/himanq/DSA-REVISION/tree/master/2109-adding-spaces-to-a-string) |
 ## String Matching
 |  |
